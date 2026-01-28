@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Lorem Ipsum Generator</h1>
+      <div class="card">
+        <div class="control-group">
+          <label>Paragraphs:</label>
+          <input type="range" id="paragraphRange" min="1" max="10" value="1" />
+          <span id="paragraphValue">1</span>
+        </div>
+
+        <div class="control-group">
+          <label>Words per Paragraph:</label>
+          <input
+            type="range"
+            id="wordsRange"
+            min="10"
+            max="100"
+            step="10"
+            value="10"
+          />
+          <span id="wordsValue">10</span>
+        </div>
+        <div class="control-group">
+          <label>Tag:</label>
+          <select id="tagSelect">
+            <option value="p">&lt;p&gt;</option>
+            <option value="div">&lt;div&gt;</option>
+            <option value="span">&lt;span&gt;</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label>Include Html:</label>
+          <select id="includeHtml">
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+          </select>
+        </div>
+        <button id="generateBtn">Generate Lorem Ipsum</button>
+        <div class="output-box" id="output"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
